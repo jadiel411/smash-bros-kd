@@ -48,7 +48,7 @@ MonoBehaviour:
   m_MinSize: {x: 300, y: 100}
   m_MaxSize: {x: 24288, y: 16192}
   vertical: 0
-  controlID: 101
+  controlID: 56
   draggingID: 0
 --- !u!114 &3
 MonoBehaviour:
@@ -410,9 +410,9 @@ MonoBehaviour:
     m_IsLocked: 0
   m_FolderTreeState:
     scrollPos: {x: 0, y: 0}
-    m_SelectedIDs: 8a620000
-    m_LastClickedID: 25226
-    m_ExpandedIDs: 000000008a62000000ca9a3bffffff7f
+    m_SelectedIDs: 80620000
+    m_LastClickedID: 25216
+    m_ExpandedIDs: 000000008062000000ca9a3bffffff7f
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -580,7 +580,7 @@ MonoBehaviour:
   m_SceneHierarchy:
     m_TreeViewState:
       scrollPos: {x: 0, y: 0}
-      m_SelectedIDs: aa620000
+      m_SelectedIDs: e0620000
       m_LastClickedID: 0
       m_ExpandedIDs: 30fbffff
       m_RenameOverlay:
@@ -975,9 +975,9 @@ MonoBehaviour:
   m_PlayAudio: 0
   m_AudioPlay: 0
   m_Position:
-    m_Target: {x: -2.4427083, y: 1.4207577, z: 1.0494785}
+    m_Target: {x: -2.1730855, y: 1.5534724, z: 1.1675017}
     speed: 2
-    m_Value: {x: -2.4427083, y: 1.4207577, z: 1.0494785}
+    m_Value: {x: -2.1730855, y: 1.5534724, z: 1.1675017}
   m_RenderMode: 0
   m_CameraMode:
     drawMode: 0
@@ -1023,9 +1023,9 @@ MonoBehaviour:
     m_GridAxis: 1
     m_gridOpacity: 0.5
   m_Rotation:
-    m_Target: {x: 0.023489345, y: 0.9428346, z: -0.32551464, w: 0.069547586}
+    m_Target: {x: 0.0654413, y: 0.8507589, z: -0.11008592, w: 0.50999486}
     speed: 2
-    m_Value: {x: 0.023974169, y: 0.9425947, z: -0.32543263, w: 0.07095163}
+    m_Value: {x: 0.065761834, y: 0.84910333, z: -0.10987334, w: 0.5124713}
   m_Size:
     m_Target: 0.1827937
     speed: 2
