@@ -19,7 +19,7 @@ MonoBehaviour:
     width: 1366
     height: 677
   m_ShowMode: 4
-  m_Title: Project
+  m_Title: Scene
   m_RootView: {fileID: 6}
   m_MinSize: {x: 875, y: 300}
   m_MaxSize: {x: 10000, y: 10000}
@@ -405,7 +405,7 @@ MonoBehaviour:
   m_LastFolders:
   - Assets
   m_LastFoldersGridSize: -1
-  m_LastProjectPath: C:\Users\admin\smash
+  m_LastProjectPath: C:\Users\admin\OneDrive\Documentos\GitHub\smash-bros-kd\smash
   m_LockTracker:
     m_IsLocked: 0
   m_FolderTreeState:
@@ -580,7 +580,7 @@ MonoBehaviour:
   m_SceneHierarchy:
     m_TreeViewState:
       scrollPos: {x: 0, y: 0}
-      m_SelectedIDs: be620000
+      m_SelectedIDs: aa620000
       m_LastClickedID: 0
       m_ExpandedIDs: 30fbffff
       m_RenameOverlay:
@@ -975,9 +975,9 @@ MonoBehaviour:
   m_PlayAudio: 0
   m_AudioPlay: 0
   m_Position:
-    m_Target: {x: -0.34367567, y: 0.58663297, z: 0.07120928}
+    m_Target: {x: -2.4427083, y: 1.4207577, z: 1.0494785}
     speed: 2
-    m_Value: {x: -0.34367567, y: 0.58663297, z: 0.07120928}
+    m_Value: {x: -2.4427083, y: 1.4207577, z: 1.0494785}
   m_RenderMode: 0
   m_CameraMode:
     drawMode: 0
@@ -1023,13 +1023,13 @@ MonoBehaviour:
     m_GridAxis: 1
     m_gridOpacity: 0.5
   m_Rotation:
-    m_Target: {x: -0.010600854, y: 0.98968124, z: -0.088664785, w: -0.11331087}
+    m_Target: {x: 0.023489345, y: 0.9428346, z: -0.32551464, w: 0.069547586}
     speed: 2
-    m_Value: {x: -0.01063398, y: 0.98957646, z: -0.09015256, w: -0.11179464}
+    m_Value: {x: 0.023974169, y: 0.9425947, z: -0.32543263, w: 0.07095163}
   m_Size:
     m_Target: 0.1827937
     speed: 2
-    m_Value: 0.2008722
+    m_Value: 0.1827937
   m_Ortho:
     m_Target: 0
     speed: 2
